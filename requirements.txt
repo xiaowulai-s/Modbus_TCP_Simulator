@@ -1,0 +1,4 @@
+# Modbus TCP Simulator
+pymodbus>=3.6.0
+PySide6>=6.6.0
+Qt.py>=1.6.0

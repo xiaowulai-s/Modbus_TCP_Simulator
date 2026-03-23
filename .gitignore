@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Configuration
+config.json
+
+# Logs
+logs/
+*.log
+
+# Virtual Environment
+venv/
+env/
+
+# Build
+dist/
+build/
+*.egg-info/
+
+# Temporary Files
+*.tmp
+*.temp
+.cache/
